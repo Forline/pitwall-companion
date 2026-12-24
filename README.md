@@ -42,11 +42,13 @@ Les captures montrent la version 0.5.0 avec des données de démonstration.
 3. Connecte-toi avec ton compte PitWall, ou crée-le dans l'application.
 4. Dans iRacing, choisis l'affichage « fenêtré sans bordure » pour voir les HUD.
 
-Sans iRacing, l'application tourne avec une course de démonstration.
+Sans iRacing, les HUD attendent une session et l'application montre les données de ton compte.
 
 ## Tes données
 
 - Les tours, les sessions et les ratings iRacing sont enregistrés sur ton compte PitWall.
+- Les résultats iRacing (`eventresult_….csv`) du dossier Téléchargements sont importés automatiquement. Ce réglage se
+  change ou se coupe dans Paramètres, « Résultats iRacing ».
 - Les données de course en direct servent à l'affichage et ne sont pas conservées.
 
 ## Versions et problèmes
