@@ -1,5 +1,21 @@
 # Journal des versions
 
+## 0.6.0 (25 décembre 2026)
+
+- Direct : tes amis ou ton équipage suivent ta course en temps réel sur le site. Coupé par défaut, tu choisis qui te suit, et tu peux ne partager qu'une session.
+- Jeux lus pour le direct : iRacing, Le Mans Ultimate, Assetto Corsa Competizione et Assetto Corsa.
+- Stratégie : en essais iRacing, l'application propose de relever tes tours, ton carburant et ton arrêt, puis crée la stratégie sur le site.
+- L'application reste près de l'horloge quand tu fermes sa fenêtre. Clic droit sur l'icône pour quitter, réglable dans les Paramètres.
+- Import d'un CSV iRacing : garde les secteurs des 10 derniers tours, le record et les meilleurs secteurs.
+- Après une coupure d'Internet, les tours, sessions et stratégies en attente partent tout seuls, sans doublon.
+
+Limites connues :
+
+- Version testée avec des jeux simulés, pas encore dans une vraie course.
+- Classement complet d'Assetto Corsa Competizione : demande un port dans le fichier `broadcasting.json` du jeu. Sans lui, seule ta voiture est transmise.
+- Assetto Corsa ne donne que ta voiture.
+- La collecte de stratégie marche avec iRacing seulement.
+
 ## 0.5.0 (25 décembre 2026)
 
 - Interface refaite à l'identité du site : tableau de bord, bibliothèque de HUD, réglages, paramètres, connexion.
