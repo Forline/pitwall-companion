@@ -1,5 +1,11 @@
 # Journal des versions
 
+## 0.6.1 (25 décembre 2026)
+
+- Correction : dans une session iRacing où un pilote a un nom d'équipe vide, l'application n'envoyait plus rien (direct, HUD, tours).
+- Une partie en panne n'arrête plus les autres.
+- Console de données : les erreurs s'affichent en rouge.
+
 ## 0.6.0 (25 décembre 2026)
 
 - Direct : tes amis ou ton équipage suivent ta course en temps réel sur le site. Coupé par défaut, tu choisis qui te suit, et tu peux ne partager qu'une session.
