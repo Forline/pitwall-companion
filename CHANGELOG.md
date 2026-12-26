@@ -1,5 +1,11 @@
 # Journal des versions
 
+## 0.6.5 (26 décembre 2026)
+
+- Correction : quand tu changes de session iRacing, le circuit, la voiture et les noms des pilotes suivent sans relancer l'application.
+- Correction : les accents des noms de pilotes s'affichent correctement.
+- Direct : le circuit est reconnu par son numéro iRacing, pour placer les voitures sur le bon tracé.
+
 ## 0.6.4 (26 décembre 2026)
 
 - Stratégie : la question s'affiche dès ton arrivée en essais iRacing, avec la durée de la course et le nombre de tours à relever.
