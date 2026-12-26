@@ -1,5 +1,15 @@
 # Journal des versions
 
+## 0.7.0 (26 décembre 2026)
+
+- Les huit HUD sont redessinés : panneaux translucides, infos importantes en grand, couleurs et polices de PitWall.
+- Les HUD n'ont plus de barre, de croix ni d'ombre. Tire un HUD pour le déplacer, affiche-le ou masque-le depuis un layout ou la bibliothèque.
+- Layouts : lance ou arrête un layout, avec un aperçu sur une vue cockpit ou sur ta propre image.
+- Tableau de bord : ton activité sur un an, tes licences, ton iRating par catégorie, tes gains par semaine, ta carrière et tes courses récentes.
+- Relative : jusqu'à cinq voitures devant et derrière.
+- Correction : l'embrayage s'affichait à l'envers dans la télémétrie.
+- Correction : le bas des HUD Télémétrie et Classement n'est plus coupé.
+
 ## 0.6.5 (26 décembre 2026)
 
 - Correction : quand tu changes de session iRacing, le circuit, la voiture et les noms des pilotes suivent sans relancer l'application.
