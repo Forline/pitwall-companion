@@ -1,5 +1,16 @@
 # Journal des versions
 
+## 0.7.1 (27 décembre 2026)
+
+- Relative : tu es toujours au milieu, les voitures devant toi sur la piste au-dessus, celles derrière toi en dessous. Cinq ou sept pilotes affichés.
+- Classement : résultats officiels de la session, avec les pilotes partis et leurs chronos. Les trois premiers, puis les pilotes autour de toi.
+- Classement : écart au meilleur chrono en essais et en qualifications, au premier en course.
+- iRating gagné ou perdu estimé en direct, dans le relative et le classement, en course officielle.
+- Télémétrie : affichage bien plus fluide.
+- Carburant : en essais et en qualifications, les infos de course ne s'affichent plus. Tours restants calculés dans une course au temps.
+- Correction : le compteur de tours donne les tours que tu as terminés, et non ceux du premier.
+- Correction : la voiture de sécurité ne compte plus comme une catégorie.
+
 ## 0.7.0 (26 décembre 2026)
 
 - Les huit HUD sont redessinés : panneaux translucides, infos importantes en grand, couleurs et polices de PitWall.
