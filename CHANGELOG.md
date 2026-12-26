@@ -1,5 +1,17 @@
 # Journal des versions
 
+## 0.6.4 (26 décembre 2026)
+
+- Stratégie : la question s'affiche dès ton arrivée en essais iRacing, avec la durée de la course et le nombre de tours à relever.
+- Relevé guidé pas à pas : un tour, l'arrêt au stand, puis les tours comptés. La stratégie se crée sans quitter la session.
+- Arrêt au stand mesuré sur tout type de voie des stands, où que soit la ligne d'arrivée.
+- Si un arrêt n'a pas pu être mesuré, l'application affiche la raison.
+- Correction : le message « Retour au garage » ne s'affiche plus par erreur quand tu prends le volant.
+- Correction : le fond du pop-up et des HUD est transparent.
+- Correction : les noms de circuits et de voitures marqués « [Legacy] » par iRacing sont reconnus.
+
+Comprend les versions 0.6.2 et 0.6.3, jamais publiées.
+
 ## 0.6.1 (25 décembre 2026)
 
 - Correction : dans une session iRacing où un pilote a un nom d'équipe vide, l'application n'envoyait plus rien (direct, HUD, tours).
