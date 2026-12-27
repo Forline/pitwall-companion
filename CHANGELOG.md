@@ -1,5 +1,11 @@
 # Journal des versions
 
+## 0.7.2 (27 décembre 2026)
+
+- Nouveau logo PitWall sur la connexion, l'accueil, le menu et les notifications.
+- Nouvelle icône de l'application Windows et près de l'horloge.
+- Écran de chargement animé avec le tracé du logo.
+
 ## 0.7.1 (27 décembre 2026)
 
 - Relative : tu es toujours au milieu, les voitures devant toi sur la piste au-dessus, celles derrière toi en dessous. Cinq ou sept pilotes affichés.
