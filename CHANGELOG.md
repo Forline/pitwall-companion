@@ -1,5 +1,12 @@
 # Journal des versions
 
+## 0.7.3 (27 décembre 2026)
+
+- Connexion avec Google : le bouton ouvre ton navigateur, puis PitWall Companion reprend la main. À la première connexion, tu choisis ton pseudo.
+- Page de connexion : les trois voitures en 3D du site remplacent l'ancien fond.
+- Paramètres : ton pseudo s'affiche à la place du début de ton e-mail.
+- Correction : ta connexion est gardée même si le PC s'arrête brutalement juste après.
+
 ## 0.7.2 (27 décembre 2026)
 
 - Nouveau logo PitWall sur la connexion, l'accueil, le menu et les notifications.
