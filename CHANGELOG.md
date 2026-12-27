@@ -1,5 +1,12 @@
 # Journal des versions
 
+## 0.7.6 (27 décembre 2026)
+
+- Manche reconnue : en test drive, l'app te propose la course du calendrier iRacing à préparer sur ce circuit avec cette voiture. Une course que ton écurie prépare passe en premier, puis celles que tu as prévues, puis tes séries suivies. Tu peux toujours en choisir une autre.
+- Essais pour l'écurie : une fois la stratégie créée, l'app demande où ranger tes essais, dans une stratégie de ton écurie, dans une nouvelle, ou en solo. Rien n'est partagé sans ta réponse.
+- Sans connexion, l'envoi attend sur ton PC et repart tout seul.
+- Quand la session contient déjà la course, l'app retrouve aussi sa série dans le calendrier.
+
 ## 0.7.5 (27 décembre 2026)
 
 - Profil pilote : pseudo, numéro, photo, couleur, pays, jeu, discipline, voiture et présentation, avec ta carte et ton drapeau qui flotte. Une modification faite dans l'app se retrouve sur le site, et l'inverse aussi. Ta photo, ton pays et ta présentation ne sont montrés à aucun autre pilote.
