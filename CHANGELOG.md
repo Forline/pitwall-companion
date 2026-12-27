@@ -1,5 +1,13 @@
 # Journal des versions
 
+## 0.7.4 (27 décembre 2026)
+
+- HUD affichés seulement en session : ils apparaissent quand tu arrives dans une session iRacing et disparaissent quand tu la quittes. Ceux que tu laisses actifs reviennent au lancement suivant. Réglable dans les Paramètres.
+- Relative : une ligne par voiture en piste, plus de lignes vides quand vous êtes peu nombreux ou que tu roules seul.
+- Relative et classement : drapeau du pays de chaque pilote et logo du constructeur de sa voiture. Chacun se masque dans la personnalisation. Ces deux HUD sont un peu plus larges : vérifie leur place dans tes layouts.
+- Drapeaux : un drapeau en 3D flotte dans le HUD, pour chaque couleur. Il se désactive dans la personnalisation.
+- Nouveaux drapeaux : débris en piste, réparation obligatoire, avertissement et disqualification. Un drapeau qui te vise alterne avec celui de la piste.
+
 ## 0.7.3 (27 décembre 2026)
 
 - Connexion avec Google : le bouton ouvre ton navigateur, puis PitWall Companion reprend la main. À la première connexion, tu choisis ton pseudo.
