@@ -1,5 +1,13 @@
 # Journal des versions
 
+## 0.7.5 (27 décembre 2026)
+
+- Profil pilote : pseudo, numéro, photo, couleur, pays, jeu, discipline, voiture et présentation, avec ta carte et ton drapeau qui flotte. Une modification faite dans l'app se retrouve sur le site, et l'inverse aussi. Ta photo, ton pays et ta présentation ne sont montrés à aucun autre pilote.
+- Photo de profil : elle s'affiche en bas du menu dès que tu l'as cadrée. Un clic dessus ouvre ton profil.
+- Paramètres rangés en sept rubriques : profil, apparence, en course, direct, résultats iRacing, compte et journal. Ctrl K les ouvre aussi.
+- Apparence : thème sombre, clair ou automatique, et animations réduites. Les HUD gardent leurs couleurs.
+- Compte : ton identifiant pilote à copier et le changement de mot de passe.
+
 ## 0.7.4 (27 décembre 2026)
 
 - HUD affichés seulement en session : ils apparaissent quand tu arrives dans une session iRacing et disparaissent quand tu la quittes. Ceux que tu laisses actifs reviennent au lancement suivant. Réglable dans les Paramètres.
