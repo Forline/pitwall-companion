@@ -1,5 +1,14 @@
 # Journal des versions
 
+## 0.7.7 (30 décembre 2026)
+
+- Anglais : toute l'app et tous les HUD existent en français et en anglais. Le sélecteur FR | EN est en bas du menu, sur la page de connexion et dans Paramètres, Apparence. Le changement est immédiat. Au premier lancement, l'app prend la langue de Windows.
+- Textes français relus : tournures et vocabulaire plus clairs, les mêmes que sur le site.
+- Taille du texte des HUD : au-dessus de 100 %, le relative, le classement et le carburant s'élargissent avec le texte. Avant, les noms des pilotes finissaient par disparaître. Si tu avais agrandi le texte, vérifie la place de ces trois HUD dans tes layouts.
+- Drapeau, télémétrie et pneus : un texte trop long passe à la ligne au lieu d'être coupé.
+- Éditeur de layouts : l'alignement suit la vraie taille de chaque HUD.
+- Correction, iRating : une course sur ovale compte dans ton rating Oval, même quand iRacing range la série en Formula Car.
+
 ## 0.7.6 (27 décembre 2026)
 
 - Manche reconnue : en test drive, l'app te propose la course du calendrier iRacing à préparer sur ce circuit avec cette voiture. Une course que ton écurie prépare passe en premier, puis celles que tu as prévues, puis tes séries suivies. Tu peux toujours en choisir une autre.
