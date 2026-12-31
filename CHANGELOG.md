@@ -1,5 +1,13 @@
 # Journal des versions
 
+## 0.7.8 (31 décembre 2026)
+
+- Qualification : chaque tour valide est enregistré avec son propre chrono. Avant, le deuxième tour pouvait manquer.
+- Tour théorique : les secteurs sont mesurés plus précisément et gardent le chrono de leur tour. Après un retour au stand ou un saut de position, le tour n'a pas de secteurs plutôt que des faux.
+- Collecte de stratégie : un arrêt au stand n'est plus perdu ou annoncé en erreur après un retour au garage, des réparations ou un défaut de relevé.
+- Sur iRacing, le tour théorique repart de zéro : il revient après tes premiers tours avec cette version. Tes records et tes chronos ne changent pas.
+- Les tours de qualification déjà perdus ne reviennent pas.
+
 ## 0.7.7 (30 décembre 2026)
 
 - Anglais : toute l'app et tous les HUD existent en français et en anglais. Le sélecteur FR | EN est en bas du menu, sur la page de connexion et dans Paramètres, Apparence. Le changement est immédiat. Au premier lancement, l'app prend la langue de Windows.
